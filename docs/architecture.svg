@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .bg { fill: #090c11; }
+      .grid-dot { fill: #1a2332; }
+      .panel { fill: #10151e; stroke: #243146; stroke-width: 2; rx: 14; }
+      .panel-twilio { fill: #171018; stroke: #e12d47; stroke-width: 2.2; rx: 14; }
+      .panel-core { fill: #0f1822; stroke: #38bdf8; stroke-width: 2.2; rx: 14; }
+      .panel-tools { fill: #0e1917; stroke: #10b981; stroke-width: 2.2; rx: 14; }
+      .box { fill: #151d2a; stroke: #2d3c54; stroke-width: 1.5; rx: 10; }
+      .box-accent { fill: #1e1620; stroke: #e12d47; stroke-width: 1.5; rx: 10; }
+      .box-emerald { fill: #10231e; stroke: #10b981; stroke-width: 1.5; rx: 10; }
+      .box-amber { fill: #231b10; stroke: #f59e0b; stroke-width: 1.5; rx: 10; }
+      .title { font-family: 'Segoe UI', Inter, system-ui, sans-serif; font-size: 32px; font-weight: 700; fill: #f1f5fb; }
+      .subtitle { font-family: 'Segoe UI', Inter, system-ui, sans-serif; font-size: 17px; font-weight: 400; fill: #9fb0c8; }
+      .sec-head { font-family: 'Segoe UI', Inter, system-ui, sans-serif; font-size: 19px; font-weight: 700; fill: #f1f5fb; }
+      .card-head { font-family: 'Segoe UI', Inter, system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #f1f5fb; }
+      .card-sub { font-family: 'Segoe UI', Inter, system-ui, sans-serif; font-size: 13.5px; font-weight: 400; fill: #a5b4cb; }
+      .mono { font-family: Consolas, 'JetBrains Mono', monospace; font-size: 13px; fill: #7dd3fc; }
+      .mono-amber { font-family: Consolas, 'JetBrains Mono', monospace; font-size: 12.5px; fill: #fbbf24; }
+      .mono-emerald { font-family: Consolas, 'JetBrains Mono', monospace; font-size: 12.5px; fill: #34d399; }
+      .mono-crimson { font-family: Consolas, 'JetBrains Mono', monospace; font-size: 12.5px; fill: #fda4af; }
+      .arrow-twilio { stroke: #f22f46; stroke-width: 2.6; fill: none; marker-end: url(#m-twilio); }
+      .arrow-cyan { stroke: #38bdf8; stroke-width: 2.6; fill: none; marker-end: url(#m-cyan); }
+      .arrow-emerald { stroke: #10b981; stroke-width: 2.6; fill: none; marker-end: url(#m-emerald); }
+      .arrow-amber { stroke: #f59e0b; stroke-width: 2.6; stroke-dasharray: 7 5; fill: none; marker-end: url(#m-amber); }
+    </style>
+
+    <marker id="m-twilio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f22f46" />
+    </marker>
+    <marker id="m-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="m-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981" />
+    </marker>
+    <marker id="m-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1920" height="1080" class="bg" />
+
+  <!-- Header Banner -->
+  <rect x="48" y="36" width="1824" height="96" class="panel" />
+  <rect x="72" y="58" width="52" height="52" rx="12" fill="#2a1219" stroke="#f22f46" stroke-width="2" />
+  <circle cx="90" cy="76" r="5" fill="#f22f46" />
+  <circle cx="106" cy="76" r="5" fill="#f22f46" />
+  <circle cx="90" cy="92" r="5" fill="#f22f46" />
+  <circle cx="106" cy="92" r="5" fill="#f22f46" />
+  <text x="144" y="78" class="title">RelayDesk AI — System Architecture (Twilio ConversationRelay)</text>
+  <text x="144" y="107" class="subtitle">Zero-Hold Service &amp; Clinic Voice AI Dispatcher · Sub-Second Token Streaming · Context-Aware Barge-In Truncation · Live SMS &amp; Nurse Handoff</text>
+  <rect x="1555" y="60" width="290" height="48" rx="8" fill="#112520" stroke="#10b981" stroke-width="1.5" />
+  <text x="1576" y="90" class="mono-emerald">Track 1: The Voice AI Agent · MIT</text>
+
+  <!-- COLUMN 1: CALLER & JUDGE ENTRY -->
+  <rect x="48" y="164" width="356" height="868" class="panel" />
+  <text x="74" y="206" class="sec-head">1. Caller &amp; Judge Entry Channels</text>
+
+  <rect x="72" y="232" width="308" height="170" class="box" />
+  <text x="92" y="264" class="card-head">Inbound Patient / Client PSTN Call</text>
+  <text x="92" y="290" class="card-sub">Caller dials clinic Twilio Voice line</text>
+  <text x="92" y="318" class="mono">+1 (844) 555-0199</text>
+  <text x="92" y="346" class="card-sub">Zero IVR menus, zero hold music;</text>
+  <text x="92" y="368" class="card-sub">answered immediately on ring 1.</text>
+
+  <rect x="72" y="428" width="308" height="205" class="box-accent" />
+  <text x="92" y="460" class="card-head">Judge "Call My Phone" Trigger</text>
+  <text x="92" y="486" class="mono-crimson">POST /api/call-judge</text>
+  <text x="92" y="514" class="card-sub">Hosted web form invokes Twilio SDK:</text>
+  <text x="92" y="540" class="mono">twilio.calls.create(&#123; to, from, url &#125;)</text>
+  <text x="92" y="568" class="card-sub">Protected by E.164 check, passcode</text>
+  <text x="92" y="590" class="card-sub">guard, and sliding-window IP rate</text>
+  <text x="92" y="612" class="card-sub">limiter (Rule 5 compliant).</text>
+
+  <rect x="72" y="660" width="308" height="182" class="box" />
+  <text x="92" y="692" class="card-head">In-Browser Voice Simulator</text>
+  <text x="92" y="718" class="card-sub">Web Speech API Mic + TTS connected</text>
+  <text x="92" y="740" class="card-sub">to exact same ConversationRelay WS</text>
+  <text x="92" y="768" class="mono">setup | prompt | interrupt | dtmf</text>
+  <text x="92" y="796" class="card-sub">Instant browser testing with 1-click</text>
+  <text x="92" y="818" class="card-sub">mid-sentence barge-in presets.</text>
+
+  <rect x="72" y="868" width="308" height="136" class="box-emerald" />
+  <text x="92" y="900" class="card-head">Caller Handset SMS Inbox</text>
+  <text x="92" y="926" class="card-sub">Receives confirmation code RD-xxxx</text>
+  <text x="92" y="948" class="card-sub">mid-call while still speaking with</text>
+  <text x="92" y="970" class="card-sub">Clara via Twilio Messaging API.</text>
+
+  <!-- COLUMN 2: TWILIO VOICE & CONVERSATIONRELAY -->
+  <rect x="456" y="164" width="440" height="868" class="panel-twilio" />
+  <text x="484" y="206" class="sec-head">2. Twilio Programmable Voice &amp; Relay</text>
+
+  <rect x="482" y="232" width="388" height="224" class="box-accent" />
+  <text x="502" y="264" class="card-head">TwiML Webhook Contract</text>
+  <text x="502" y="290" class="mono-crimson">POST /twiml/inbound &amp; /twiml/outbound</text>
+  <text x="502" y="320" class="mono">&lt;Response&gt;</text>
+  <text x="502" y="342" class="mono">  &lt;Connect action="/twiml/connect-action"&gt;</text>
+  <text x="502" y="364" class="mono">    &lt;ConversationRelay</text>
+  <text x="502" y="386" class="mono">      url="wss://.../ws/conversation-relay"</text>
+  <text x="502" y="408" class="mono">      ttsProvider="ElevenLabs" interruptible="true"</text>
+  <text x="502" y="430" class="mono">      transcriptionProvider="Deepgram" /&gt;</text>
+
+  <rect x="482" y="482" width="388" height="280" class="box" />
+  <text x="502" y="514" class="card-head">ConversationRelay Media Orchestrator</text>
+  <text x="502" y="542" class="card-sub">STT: Deepgram nova-3-general (low-latency)</text>
+  <text x="502" y="566" class="card-sub">TTS: ElevenLabs (UgBBYS2sOqTuMpoF3BR0)</text>
+  <text x="502" y="596" class="mono-amber">Caller -&gt; App JSON Frames:</text>
+  <text x="502" y="618" class="mono">• setup (callSid, sessionId, from, customParams)</text>
+  <text x="502" y="640" class="mono">• prompt (voicePrompt, lang, last: true)</text>
+  <text x="502" y="662" class="mono-amber">• interrupt (utteranceUntilInterrupt, ms)</text>
+  <text x="502" y="684" class="mono">• dtmf (digit: "0" | "1")</text>
+  <text x="502" y="714" class="mono-emerald">App -&gt; Twilio JSON Frames:</text>
+  <text x="502" y="738" class="mono">• text (token, last, interruptible: true)</text>
+
+  <rect x="482" y="788" width="388" height="216" class="box-accent" />
+  <text x="502" y="820" class="card-head">Live Escalation &amp; SMS Channels</text>
+  <text x="502" y="848" class="mono-crimson">POST /twiml/connect-action</text>
+  <text x="502" y="874" class="card-sub">Parses HandoffData from {"type":"end"}:</text>
+  <text x="502" y="900" class="mono">&lt;Dial&gt;+18445550111&lt;/Dial&gt; (On-Call Nurse)</text>
+  <text x="502" y="936" class="mono-emerald">Twilio Programmable SMS (Messages.create)</text>
+  <text x="502" y="962" class="card-sub">Sends instant appointment code RD-xxxx</text>
+  <text x="502" y="984" class="card-sub">to caller handset during active voice turn.</text>
+
+  <!-- COLUMN 3: RELAYDESK AI BACKEND & CONSOLE -->
+  <rect x="948" y="164" width="464" height="868" class="panel-core" />
+  <text x="976" y="206" class="sec-head">3. RelayDesk AI Engine (Node + TS + WS)</text>
+
+  <rect x="974" y="232" width="412" height="244" class="box-amber" />
+  <text x="994" y="264" class="card-head">ConversationRelayHub State Machine</text>
+  <text x="994" y="290" class="mono">WSS /ws/conversation-relay</text>
+  <text x="994" y="320" class="card-sub">• Validates X-Twilio-Signature handshake</text>
+  <text x="994" y="344" class="card-sub">• AbortController halts token stream in &lt;5ms</text>
+  <text x="994" y="366" class="card-sub">  upon receiving Twilio "interrupt" event</text>
+  <text x="994" y="392" class="mono-amber">• Truncates LLM history to exact spoken</text>
+  <text x="994" y="414" class="mono-amber">  utteranceUntilInterrupt (no stale memory!)</text>
+  <text x="994" y="442" class="card-sub">• Supports applicationReconnect continuity</text>
+
+  <rect x="974" y="502" width="412" height="232" class="box" />
+  <text x="994" y="534" class="card-head">Voice-Tuned Reasoning Brain</text>
+  <text x="994" y="562" class="mono">Google Gemini 2.5 Flash + Clinical NLU</text>
+  <text x="994" y="592" class="card-sub">• Spoken-cadence guardrails (15-28 words/turn,</text>
+  <text x="994" y="614" class="card-sub">  zero markdown lists, natural contractions)</text>
+  <text x="994" y="640" class="card-sub">• Preserves inter-token whitespace so ElevenLabs</text>
+  <text x="994" y="662" class="card-sub">  prosody renders smoothly without clipping</text>
+  <text x="994" y="688" class="card-sub">• Deterministic clinical fallback guarantees</text>
+  <text x="994" y="710" class="card-sub">  100% uptime in CI tests &amp; offline sandboxes</text>
+
+  <rect x="974" y="760" width="412" height="244" class="box" />
+  <text x="994" y="792" class="card-head">React 19 Live Dispatch Console</text>
+  <text x="994" y="820" class="mono">WSS /ws/dashboard (Real-Time Telemetry)</text>
+  <text x="994" y="850" class="card-sub">• Sub-second first-token latency meter</text>
+  <text x="994" y="874" class="card-sub">• Visual barge-in strikethrough diff trace</text>
+  <text x="994" y="898" class="card-sub">• Live TwiML XML &amp; WS JSON wire inspector</text>
+  <text x="994" y="922" class="card-sub">• Real-time calendar flip &amp; SMS outbox feed</text>
+  <text x="994" y="946" class="card-sub">• Priority CRITICAL triage alert banner</text>
+
+  <!-- COLUMN 4: 4 ACTIONABLE TOOLS & PERSISTENT STORE -->
+  <rect x="1464" y="164" width="408" height="868" class="panel-tools" />
+  <text x="1490" y="206" class="sec-head">4. Mid-Call Action Tools &amp; Store</text>
+
+  <rect x="1488" y="232" width="360" height="148" class="box-emerald" />
+  <text x="1508" y="264" class="card-head">1. lookupCallerHistory()</text>
+  <text x="1508" y="290" class="mono-emerald">Key: Caller E.164 Phone (+1415...)</text>
+  <text x="1508" y="316" class="card-sub">Fetches patient name, preferred clinician,</text>
+  <text x="1508" y="338" class="card-sub">prior crown/visit chart notes &amp; allergies</text>
+  <text x="1508" y="360" class="card-sub">on Turn 1 (&lt;5ms latency).</text>
+
+  <rect x="1488" y="402" width="360" height="148" class="box-emerald" />
+  <text x="1508" y="434" class="card-head">2. findOpenAppointmentSlots()</text>
+  <text x="1508" y="460" class="mono-emerald">Filter: specialty | day | morning/pm</text>
+  <text x="1508" y="486" class="card-sub">Queries live schedule across clinicians</text>
+  <text x="1508" y="508" class="card-sub">(Dr. Maya Lin, Dr. Marcus Vance, Elena</text>
+  <text x="1508" y="530" class="card-sub">Rostova) — zero hallucinated times.</text>
+
+  <rect x="1488" y="572" width="360" height="164" class="box-emerald" />
+  <text x="1508" y="604" class="card-head">3. confirmBookingAndSendSms()</text>
+  <text x="1508" y="630" class="mono-emerald">Atomic Lock + Twilio SMS Dispatch</text>
+  <text x="1508" y="656" class="card-sub">Prevents double-booking, writes code</text>
+  <text x="1508" y="678" class="card-sub">RD-xxxx to persistent store, and fires</text>
+  <text x="1508" y="700" class="card-sub">Twilio Messages.create immediately.</text>
+
+  <rect x="1488" y="758" width="360" height="142" class="box-accent" />
+  <text x="1508" y="790" class="card-head">4. routeUrgentEscalation()</text>
+  <text x="1508" y="816" class="mono-crimson">Red-Flag Symptom / DTMF 0 Trigger</text>
+  <text x="1508" y="842" class="card-sub">Logs CRITICAL triage alert &amp; sends</text>
+  <text x="1508" y="864" class="mono">&#123;"type":"end","handoffData":"..."&#125;</text>
+  <text x="1508" y="886" class="card-sub">to bridge live on-call triage nurse.</text>
+
+  <rect x="1488" y="918" width="360" height="86" class="box" />
+  <text x="1508" y="950" class="card-head">Atomic Persistent JSON Store</text>
+  <text x="1508" y="978" class="mono">data/relaydesk-store.json</text>
+
+  <!-- CONNECTING ARROWS (routed through clean gutters, never crossing text) -->
+  <path d="M 380 315 L 476 315" class="arrow-twilio" />
+  <path d="M 380 530 L 430 530 L 430 375 L 476 375" class="arrow-twilio" />
+  <path d="M 380 750 L 442 750 L 442 469 L 924 469 L 924 350 L 968 350" class="arrow-cyan" />
+  <path d="M 870 344 L 968 344" class="arrow-twilio" />
+  <path d="M 870 610 L 968 610" class="arrow-cyan" />
+  <path d="M 968 665 L 876 665" class="arrow-emerald" />
+  <path d="M 968 830 L 876 830" class="arrow-amber" />
+  <path d="M 482 950 L 386 936" class="arrow-emerald" />
+
+  <path d="M 1386 310 L 1482 310" class="arrow-emerald" />
+  <path d="M 1386 476 L 1482 476" class="arrow-emerald" />
+  <path d="M 1386 645 L 1482 645" class="arrow-emerald" />
+  <path d="M 1386 825 L 1482 825" class="arrow-twilio" />
+</svg>
